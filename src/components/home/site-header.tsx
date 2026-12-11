@@ -211,7 +211,7 @@ export function SiteHeader({
         ) : (
           <Link
             href={href(lang, "samples")}
-            className="whitespace-nowrap rounded-full bg-lime-500 px-6 py-3.75 max-[720px]:hidden text-sm font-label font-medium text-green-900 hover:brightness-95"
+            className="inline-flex min-h-11 items-center whitespace-nowrap rounded-full bg-lime-500 px-4.5 max-[720px]:hidden text-[13px] font-label font-medium text-green-900 hover:brightness-95"
           >
             {nav.cta}
           </Link>
