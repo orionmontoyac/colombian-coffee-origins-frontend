@@ -200,7 +200,7 @@ Owner-provided facts (not placeholders anymore): name **Buena Taza** · domain *
 - [ ] **T6.2 Brand copy, SEO and AI facts** · Owner: content-seo (dict keys + src/lib/seo/** + OG images), then ai-discoverability (src/lib/ai/**, llms*.txt, md) · after T6.1
   - [x] Every hard-coded "Colombian Coffee Origins" in `src/**` (dictionaries, journal content, OG images, metadata, JSON-LD) reads "Buena Taza" or uses `site.name`; footer email shows `contacto@buenataza.co` from `site.contact` (no bracket placeholder).
   - [x] Organization JSON-LD: `logo` points to the new logo file, `url` = base URL, `contactPoint` has email and telephone `+573217837227`.
-  - [ ] SPEC.md brand line already updated by owner; llms.txt / llms-full.txt / facts use the new name and contact.
+  - [x] SPEC.md brand line already updated by owner; llms.txt / llms-full.txt / facts use the new name and contact.
   - Verify: `npm run build && ! grep -rn "Colombian Coffee Origins\|yourdomain" src && npm run check:seo -- --ai && npx playwright test tests/e2e/facts.spec.ts`
 - [ ] **T6.3 Brand QA** · Owner: qa · after T6.2
   - [ ] Screenshots of header, footer, contact page at 1440/390 EN/ES show the logo and new contact; axe clean; existing specs that assert the old name/placeholders are updated.
