@@ -198,8 +198,8 @@ Owner-provided facts (not placeholders anymore): name **Buena Taza** · domain *
   - [x] ASSETS.md: mark name, email, WhatsApp, domain, logo rows as provided.
   - Verify: `npm run check:tokens && npm run build && grep -q "Buena Taza" src/lib/site.ts && ! grep -rn "yourdomain\|3000000000" src/lib/site.ts`
 - [ ] **T6.2 Brand copy, SEO and AI facts** · Owner: content-seo (dict keys + src/lib/seo/** + OG images), then ai-discoverability (src/lib/ai/**, llms*.txt, md) · after T6.1
-  - [ ] Every hard-coded "Colombian Coffee Origins" in `src/**` (dictionaries, journal content, OG images, metadata, JSON-LD) reads "Buena Taza" or uses `site.name`; footer email shows `contacto@buenataza.co` from `site.contact` (no bracket placeholder).
-  - [ ] Organization JSON-LD: `logo` points to the new logo file, `url` = base URL, `contactPoint` has email and telephone `+573217837227`.
+  - [x] Every hard-coded "Colombian Coffee Origins" in `src/**` (dictionaries, journal content, OG images, metadata, JSON-LD) reads "Buena Taza" or uses `site.name`; footer email shows `contacto@buenataza.co` from `site.contact` (no bracket placeholder).
+  - [x] Organization JSON-LD: `logo` points to the new logo file, `url` = base URL, `contactPoint` has email and telephone `+573217837227`.
   - [ ] SPEC.md brand line already updated by owner; llms.txt / llms-full.txt / facts use the new name and contact.
   - Verify: `npm run build && ! grep -rn "Colombian Coffee Origins\|yourdomain" src && npm run check:seo -- --ai && npx playwright test tests/e2e/facts.spec.ts`
 - [ ] **T6.3 Brand QA** · Owner: qa · after T6.2

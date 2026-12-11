@@ -9,7 +9,7 @@ const BRAND_FULL = site.name;
 
 /** Remove a trailing brand written by a page author ("... | Origins", "... · Buena Taza"). */
 function stripBrand(title: string): string {
-  return title.replace(/\s*[|·–-]\s*(Buena Taza|Colombian Coffee Origins|Origins)\s*$/i, "").trim();
+  return title.replace(/\s*[|·–-]\s*(Buena Taza|Origins)\s*$/i, "").trim();
 }
 
 /** `Page title · Buena Taza`, dropping the suffix to stay at 60 characters or fewer. */
