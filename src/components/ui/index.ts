@@ -18,3 +18,4 @@ export { SubpageBanner, type BannerStat, type SubpageBannerProps } from "./subpa
 export { TrustBadge, type TrustLevel } from "./trust-badge";
 export { WhatsAppButton, whatsappUrl } from "./whatsapp-button";
 export { uiLabels } from "./labels";
+export { Logo } from "./logo";

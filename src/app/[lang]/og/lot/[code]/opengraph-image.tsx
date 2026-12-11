@@ -18,7 +18,7 @@ export default async function Image({ params }: { params: Promise<{ lang: string
   const fmt = new Intl.NumberFormat(lang === "es" ? "es-CO" : "en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
   return renderOg({
     eyebrow: lang === "es" ? `Lote ${lot?.code ?? ""} · café verde` : `Lot ${lot?.code ?? ""} · green coffee`,
-    title: lot?.variety ?? "Colombian Coffee Origins",
+    title: lot?.variety ?? "Buena Taza",
     accent: lot ? `· ${processes[lang][lot.process]}` : undefined,
     lines: lot ? [lot.producerName, `${lot.farm} · ${lot.region}`] : undefined,
     badge: lot
@@ -27,6 +27,6 @@ export default async function Image({ params }: { params: Promise<{ lang: string
           value: lot.priceUsdPerKg !== null ? `USD ${fmt.format(lot.priceUsdPerKg)}` : lang === "es" ? "A consultar" : "On request",
         }
       : undefined,
-    footer: "Colombian Coffee Origins",
+    footer: "Buena Taza",
   });
 }

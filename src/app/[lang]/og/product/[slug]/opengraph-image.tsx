@@ -11,7 +11,7 @@ export default async function Image({ params }: { params: Promise<{ lang: string
   const { lang: l, slug } = await params;
   const lang = hasLocale(l) ? l : "en";
   const p = getProduct(slug);
-  if (!p) return renderOg({ eyebrow: "Colombian Coffee Origins", title: "Roasted coffee", footer: "Colombia only" });
+  if (!p) return renderOg({ eyebrow: "Buena Taza", title: "Roasted coffee", footer: "Colombia only" });
   const s = defaultSize(p);
   const producer = p.producerSlug ? getProducer(p.producerSlug) : undefined;
   const cop = new Intl.NumberFormat(lang === "es" ? "es-CO" : "en-US", { maximumFractionDigits: 0 }).format(s.priceCop);
@@ -24,6 +24,6 @@ export default async function Image({ params }: { params: Promise<{ lang: string
       producer ? `${producer.name} · ${producer.farm}, ${producer.town}` : "Urrao, Antioquia",
     ],
     badge: { label: lang === "es" ? `Bolsa de ${s.grams} g` : `${s.grams} g bag`, value: `COP ${cop}` },
-    footer: "Colombian Coffee Origins",
+    footer: "Buena Taza",
   });
 }

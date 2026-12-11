@@ -22,7 +22,7 @@ export function llmsTxt(): string {
     `> ${p.summary}`,
     `> ${p.exampleNote} Updated ${CONTENT_UPDATED}.`,
     "",
-    `Trust levels: every lot shows what we checked ourselves. Registered means the producer is on our platform, Farm verified means we visited the farm, and Coffee verified means we also cupped the exact lot and confirmed its kilos. Cupping scores (SCA) appear only on lots we have cupped. Minimum order is ${facts.minOrderKg} kg (one box); the first ${facts.sampleGrams} g sample is free for verified buyers. Prices are USD per kg FOB Colombia. The roasted coffee shop delivers inside Colombia only, in COP. Spanish versions are listed under Optional.`,
+    `Trust levels: every lot shows what we checked ourselves. Registered means the producer is on our platform, Farm verified means we visited the farm, and Coffee verified means we also cupped the exact lot and confirmed its kilos. Cupping scores (SCA) appear only on lots we have cupped. Minimum order is ${facts.minOrderKg} kg (one box); the first ${facts.sampleGrams} g sample is free for verified buyers. Prices are USD per kg FOB Colombia. The roasted coffee shop delivers inside Colombia only, in COP. Contact: ${facts.email}, WhatsApp ${facts.whatsapp}. Spanish versions are listed under Optional.`,
     "",
     "## Green coffee",
     ...green.map(item),

@@ -5,6 +5,8 @@ import Link from "next/link";
 import { useEffect, useId, useRef, useState, type MouseEvent } from "react";
 import type { Dictionary, Locale } from "@/app/[lang]/dictionaries";
 import { CartIcon } from "@/components/ui/icons";
+import { Logo } from "@/components/ui/logo";
+import { site } from "@/lib/site";
 import { SkipLink } from "@/components/ui/skip-link";
 import { uiLabels } from "@/components/ui/labels";
 import { href } from "@/lib/routes";
@@ -23,15 +25,6 @@ function CoBadge({ label }: { label: string }) {
     <span className="rounded-full bg-brown px-1.5 py-0.5 text-[9px] font-bold tracking-[0.04em] text-white">
       {label}
     </span>
-  );
-}
-
-function LogoMark() {
-  return (
-    <svg width="36" height="36" viewBox="0 0 32 32" aria-hidden="true">
-      <ellipse cx="16" cy="16" rx="9" ry="13" transform="rotate(35 16 16)" fill="var(--primary)" />
-      <path d="M10 24 C 14 18, 18 14, 22 8" stroke="var(--accent)" strokeWidth="2.4" fill="none" strokeLinecap="round" />
-    </svg>
   );
 }
 
@@ -145,8 +138,8 @@ export function SiteHeader({
           href={href(lang, "home")}
           className="flex items-center gap-2.5 whitespace-nowrap font-display text-xl font-semibold text-green-900"
         >
-          <LogoMark />
-          <span className="max-[720px]:sr-only">Colombian Coffee Origins</span>
+          <Logo alt="" />
+          <span className="max-[720px]:sr-only">{site.name}</span>
         </Link>
         <span className="ear ear-br left-full top-0" />
         <span className="ear ear-br left-0 top-full" />

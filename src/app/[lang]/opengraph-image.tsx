@@ -1,7 +1,7 @@
 import { hasLocale } from "@/app/[lang]/dictionaries";
 import { ogContentType, ogSize, renderOg } from "@/lib/seo/og";
 
-export const alt = "Colombian Coffee Origins: specialty coffee direct from family farms in Urrao, Antioquia";
+export const alt = "Buena Taza: specialty coffee direct from family farms in Urrao, Antioquia";
 export const size = ogSize;
 export const contentType = ogContentType;
 

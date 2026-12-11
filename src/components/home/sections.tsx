@@ -5,6 +5,7 @@ import type { Dictionary, Locale } from "@/app/[lang]/dictionaries";
 import { sampleLots, type SampleLot } from "@/data/sample-lots";
 import { ColombiaIcon } from "@/components/ui/colombia-icons";
 import { CtaPanel } from "@/components/ui/cta-panel";
+import { Logo } from "@/components/ui/logo";
 import { LotCard } from "@/components/ui/lot-card";
 import { SectionHeader } from "@/components/ui/section-header";
 import { TrustBadge } from "@/components/ui/trust-badge";
@@ -17,15 +18,6 @@ import farmersHarvest from "@/assets/home/farmers-harvest.jpg";
 import cherries from "@/assets/home/lot-chiroso-cherries.jpg";
 
 /* ---------- Shared pieces ---------- */
-
-function LogoMark({ size = 48 }: { size?: number }) {
-  return (
-    <svg width={size} height={size} viewBox="0 0 32 32" aria-hidden="true">
-      <ellipse cx="16" cy="16" rx="9" ry="13" transform="rotate(35 16 16)" fill="var(--accent)" />
-      <path d="M10 24 C 14 18, 18 14, 22 8" stroke="var(--primary)" strokeWidth="2.4" fill="none" strokeLinecap="round" />
-    </svg>
-  );
-}
 
 /* ---------- Our farmers ---------- */
 
@@ -361,8 +353,8 @@ export function SiteFooter({ lang, dict }: { lang: Locale; dict: Dictionary }) {
             href={href(lang, "home")}
             className="inline-flex items-center gap-3.5 font-display text-2xl font-semibold sm:text-[30px]"
           >
-            <LogoMark />
-            Colombian Coffee Origins
+            <Logo height={48} alt="" />
+            {site.name}
           </Link>
           <p className="mt-[18px] text-lg leading-relaxed text-mist">{f.tagline}</p>
         </div>

@@ -30,7 +30,7 @@
   "liveRemoved": "{name} removed from your cart",
   "floating": "View cart",
   "message": {
-    "greeting": "Hi! I'd like to order from Colombian Coffee Origins:",
+    "greeting": "Hi! I'd like to order from Buena Taza:",
     "line": "{qty} x {name} ({brand}), {grind}, {grams} g: {price}",
     "subtotal": "Subtotal: {amount}",
     "shipping": "Shipping: {amount}",

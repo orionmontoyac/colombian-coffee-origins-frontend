@@ -5,7 +5,7 @@ import { expect, test } from "@playwright/test";
  * /llms.txt, /md/*, and the server-rendered /en and /es pages. Constants below are the
  * contract; the price ranges are read from the Markdown home and must appear on the HTML home.
  */
-const NAME = "Colombian Coffee Origins";
+const NAME = "Buena Taza";
 const ORIGIN = "Urrao, Antioquia, Colombia";
 
 const langs = [
@@ -24,7 +24,7 @@ test.describe("canonical facts match across llms.txt, Markdown and HTML", () => 
     for (const h of ["## Green coffee", "## Roasted coffee shop (Colombia only)", "## Producers", "## For buyers", "## Optional"]) {
       expect(body).toContain(h);
     }
-    for (const fact of [ORIGIN, "USD per kg FOB", "free samples", "inside Colombia only", "COP", "35 kg", "200 g"]) {
+    for (const fact of [ORIGIN, "USD per kg FOB", "free samples", "inside Colombia only", "COP", "35 kg", "200 g", "contacto@buenataza.co", "+57 321 783 7227"]) {
       expect(body, fact).toContain(fact);
     }
     expect(body).toMatch(/\]\(https?:\/\/[^)]+\/md\/en\/coffees\/urr-024\)/);

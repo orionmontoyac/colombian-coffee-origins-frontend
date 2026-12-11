@@ -110,7 +110,7 @@ export const contentEs: ArticleContent = {
   urrao: [
     {
       p: [
-        "Urrao es un pueblo de montaña en el suroccidente de Antioquia, Colombia, y el primer origen de Colombian Coffee Origins. Es una región de fincas familiares, noches frías y laderas altas, y es la cuna de la variedad Chiroso. Esta guía cuenta dónde queda Urrao, qué hace distintivo a su café, cuándo se cosecha y cómo puedes comprarlo.",
+        "Urrao es un pueblo de montaña en el suroccidente de Antioquia, Colombia, y el primer origen de Buena Taza. Es una región de fincas familiares, noches frías y laderas altas, y es la cuna de la variedad Chiroso. Esta guía cuenta dónde queda Urrao, qué hace distintivo a su café, cuándo se cosecha y cómo puedes comprarlo.",
       ],
     },
     {

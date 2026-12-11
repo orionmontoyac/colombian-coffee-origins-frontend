@@ -7,9 +7,9 @@ export type SiteLocale = (typeof locales)[number];
 export const defaultLocale: SiteLocale = "en";
 
 export const site = {
-  name: "Colombian Coffee Origins",
+  name: "Buena Taza",
   /** Canonical origin without a trailing slash. Set NEXT_PUBLIC_SITE_URL in production. */
-  baseUrl: (process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3100").replace(/\/$/, ""),
+  baseUrl: (process.env.NEXT_PUBLIC_SITE_URL ?? "https://buenataza.co").replace(/\/$/, ""),
   locales,
   defaultLocale,
   /** Business lines, used in metadata and JSON-LD */
@@ -18,14 +18,12 @@ export const site = {
   origin: "Urrao",
 
   contact: {
-    // PLACEHOLDER: owner to provide
-    email: "hello@yourdomain.com",
-    // PLACEHOLDER: owner to provide (PQRS: peticiones, quejas, reclamos y sugerencias; required for the Colombian shop)
-    pqrsEmail: "pqrs@yourdomain.com",
-    // PLACEHOLDER: owner to provide (international format, used for the green line and the shop)
-    whatsappNumber: "+573000000000",
-    // PLACEHOLDER: owner to provide (shown to people)
-    whatsappDisplay: "+57 300 000 0000",
+    email: "contacto@buenataza.co",
+    /** PQRS: peticiones, quejas, reclamos y sugerencias (required for the Colombian shop) */
+    pqrsEmail: "contacto@buenataza.co",
+    /** International format, used for the green line and the shop */
+    whatsappNumber: "+573217837227",
+    whatsappDisplay: "+57 321 783 7227",
   },
 
   /** Organization.sameAs. Empty strings are skipped by JSON-LD and footers until the owner provides them. */

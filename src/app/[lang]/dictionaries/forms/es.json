@@ -97,7 +97,7 @@
   },
   "contact": {
     "meta": {
-      "title": "Contacto | Colombian Coffee Origins",
+      "title": "Contacto | Buena Taza",
       "description": "Escríbenos por WhatsApp, correo o formulario: lotes de café verde, la tienda de café tostado o vender tu café desde Urrao."
     },
     "breadcrumb": { "home": "Inicio", "current": "Contacto" },
@@ -119,7 +119,7 @@
       "text": "Datos de contacto de ejemplo para esta vista previa. El dueño los reemplaza antes del lanzamiento.",
       "whatsappTitle": "WhatsApp",
       "whatsappLabel": "Escribir por WhatsApp",
-      "whatsappMessage": "Hola, tengo una pregunta sobre Colombian Coffee Origins.",
+      "whatsappMessage": "Hola, tengo una pregunta sobre Buena Taza.",
       "emailTitle": "Correo",
       "addressTitle": "Dónde estamos",
       "address": "Urrao y Medellín, Antioquia, Colombia",

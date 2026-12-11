@@ -27,7 +27,7 @@ export default defineConfig({
     },
   ],
   webServer: {
-    command: `npm run build && npm run start -- -p ${port}`,
+    command: `NEXT_PUBLIC_SITE_URL=http://localhost:${port} npm run build && npm run start -- -p ${port}`,
     url: `http://localhost:${port}/en`,
     reuseExistingServer: !process.env.CI,
     timeout: 300_000,

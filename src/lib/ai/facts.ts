@@ -20,6 +20,8 @@ const nf = (lang: Locale, n: number, digits = 0) =>
 
 export const facts = {
   name: site.name,
+  email: site.contact.email,
+  whatsapp: site.contact.whatsappDisplay,
   origin: "Urrao, Antioquia, Colombia",
   town: "Urrao",
   department: "Antioquia",

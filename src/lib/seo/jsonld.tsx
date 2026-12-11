@@ -40,10 +40,10 @@ export function organization(): Node {
     "@type": "Organization",
     "@id": ORG_ID,
     name: site.name,
-    url: absoluteUrl("/en"),
-    logo: absoluteUrl("/images/bean-brown.png"),
+    url: site.baseUrl,
+    logo: absoluteUrl("/brand/logo.png"),
     description:
-      "Colombian Coffee Origins connects family coffee farms in Urrao, Antioquia, with roasters and importers (green coffee, USD per kg FOB) and sells roasted coffee inside Colombia (COP).",
+      `${site.name} connects family coffee farms in Urrao, Antioquia, with roasters and importers (green coffee, USD per kg FOB) and sells roasted coffee inside Colombia (COP).`,
     areaServed: "Worldwide",
     ...(links.length ? { sameAs: links } : {}),
     address,
@@ -62,7 +62,7 @@ export function website(): Node {
     "@type": "WebSite",
     "@id": WEBSITE_ID,
     name: site.name,
-    url: absoluteUrl("/en"),
+    url: site.baseUrl,
     inLanguage: ["en", "es"],
     publisher: orgRef,
   };

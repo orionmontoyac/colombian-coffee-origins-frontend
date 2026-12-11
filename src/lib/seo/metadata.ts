@@ -6,17 +6,16 @@ import { absoluteUrl, site } from "@/lib/site";
 /** Brand suffix rules: full brand when the title still fits in 60 characters, short brand next, none last. */
 export const TITLE_MAX = 60;
 const BRAND_FULL = site.name;
-const BRAND_SHORT = "Origins";
 
-/** Remove a trailing brand written by a page author ("... | Origins", "... · Colombian Coffee Origins"). */
+/** Remove a trailing brand written by a page author ("... | Origins", "... · Buena Taza"). */
 function stripBrand(title: string): string {
-  return title.replace(/\s*[|·–-]\s*(Colombian Coffee Origins|Origins)\s*$/i, "").trim();
+  return title.replace(/\s*[|·–-]\s*(Buena Taza|Colombian Coffee Origins|Origins)\s*$/i, "").trim();
 }
 
-/** `Page title · Colombian Coffee Origins`, falling back to `· Origins` or no suffix to stay at 60 characters or fewer. */
+/** `Page title · Buena Taza`, dropping the suffix to stay at 60 characters or fewer. */
 export function brandedTitle(title: string): string {
   const base = stripBrand(title);
-  for (const brand of [BRAND_FULL, BRAND_SHORT]) {
+  for (const brand of [BRAND_FULL]) {
     const full = `${base} · ${brand}`;
     if (full.length <= TITLE_MAX) return full;
   }
@@ -44,8 +43,8 @@ export function markdownUrl(publicPath: string): string | undefined {
 }
 
 const OG_ALT = {
-  en: "Colombian Coffee Origins: specialty coffee direct from family farms in Urrao, Antioquia, Colombia",
-  es: "Colombian Coffee Origins: café especial directo de fincas familiares en Urrao, Antioquia, Colombia",
+  en: "Buena Taza: specialty coffee direct from family farms in Urrao, Antioquia, Colombia",
+  es: "Buena Taza: café especial directo de fincas familiares en Urrao, Antioquia, Colombia",
 } as const;
 
 /**

@@ -191,11 +191,11 @@ Each page task has these **standard checkpoints** in addition to its own:
 
 Owner-provided facts (not placeholders anymore): name **Buena Taza** · domain **https://buenataza.co** · email **contacto@buenataza.co** · phone/WhatsApp **+573217837227** (display `+57 321 783 7227`). Logo source: `public/brand/logo-source.png` (1023×1023 RGBA, extracted from the owner's `Image Layer.svg`; cup with Andes mountains + steam).
 
-- [ ] **T6.1 Brand constants and logo** · Owner: foundation-builder · Owns: src/lib/site.ts, src/components/ui/**, src/components/home/site-header.tsx, src/components/home/sections.tsx (LogoMark only), public/brand/**, src/app/favicon.ico, src/app/icon.png, src/app/apple-icon.png, ASSETS.md (rows), DECISIONS.md (append)
-  - [ ] `site.name = "Buena Taza"`; `baseUrl` default `https://buenataza.co` (env still overrides; dev/test scripts keep localhost); `contact.email` and `pqrsEmail` = `contacto@buenataza.co`; `whatsappNumber` `+573217837227`, `whatsappDisplay` `+57 321 783 7227`; remove their PLACEHOLDER comments.
-  - [ ] Optimized logo files in `public/brand/` (trimmed transparent PNG/WebP at sizes the header and footer use; keep total small), one shared `Logo` component in `src/components/ui/` replacing both `LogoMark`s (header + footer) with alt/aria "Buena Taza".
-  - [ ] Favicon + `icon.png` + `apple-icon.png` generated from the logo (Next 16 file conventions; read node_modules/next/dist/docs).
-  - [ ] ASSETS.md: mark name, email, WhatsApp, domain, logo rows as provided.
+- [x] **T6.1 Brand constants and logo** · Owner: foundation-builder · Owns: src/lib/site.ts, src/components/ui/**, src/components/home/site-header.tsx, src/components/home/sections.tsx (LogoMark only), public/brand/**, src/app/favicon.ico, src/app/icon.png, src/app/apple-icon.png, ASSETS.md (rows), DECISIONS.md (append)
+  - [x] `site.name = "Buena Taza"`; `baseUrl` default `https://buenataza.co` (env still overrides; dev/test scripts keep localhost); `contact.email` and `pqrsEmail` = `contacto@buenataza.co`; `whatsappNumber` `+573217837227`, `whatsappDisplay` `+57 321 783 7227`; remove their PLACEHOLDER comments.
+  - [x] Optimized logo files in `public/brand/` (trimmed transparent PNG/WebP at sizes the header and footer use; keep total small), one shared `Logo` component in `src/components/ui/` replacing both `LogoMark`s (header + footer) with alt/aria "Buena Taza".
+  - [x] Favicon + `icon.png` + `apple-icon.png` generated from the logo (Next 16 file conventions; read node_modules/next/dist/docs).
+  - [x] ASSETS.md: mark name, email, WhatsApp, domain, logo rows as provided.
   - Verify: `npm run check:tokens && npm run build && grep -q "Buena Taza" src/lib/site.ts && ! grep -rn "yourdomain\|3000000000" src/lib/site.ts`
 - [ ] **T6.2 Brand copy, SEO and AI facts** · Owner: content-seo (dict keys + src/lib/seo/** + OG images), then ai-discoverability (src/lib/ai/**, llms*.txt, md) · after T6.1
   - [ ] Every hard-coded "Colombian Coffee Origins" in `src/**` (dictionaries, journal content, OG images, metadata, JSON-LD) reads "Buena Taza" or uses `site.name`; footer email shows `contacto@buenataza.co` from `site.contact` (no bracket placeholder).

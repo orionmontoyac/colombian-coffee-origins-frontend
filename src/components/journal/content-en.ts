@@ -114,7 +114,7 @@ export const contentEn: ArticleContent = {
   urrao: [
     {
       p: [
-        "Urrao is a mountain town in the southwest of Antioquia, Colombia, and the first origin on Colombian Coffee Origins. It is a region of family farms, cool nights and high slopes, and it is home to the Chiroso variety. This guide covers where Urrao is, what makes its coffee distinctive, when it is harvested and how you can buy it.",
+        "Urrao is a mountain town in the southwest of Antioquia, Colombia, and the first origin on Buena Taza. It is a region of family farms, cool nights and high slopes, and it is home to the Chiroso variety. This guide covers where Urrao is, what makes its coffee distinctive, when it is harvested and how you can buy it.",
       ],
     },
     {
