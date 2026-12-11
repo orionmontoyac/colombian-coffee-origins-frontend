@@ -1,0 +1,20 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "design-system-font",
+        "value": "vollkorn hero fallback",
+        "createdAt": "2026-11-14T02:56:06.950Z",
+        "reason": "Loading fallback only: Arial sized so the hero title wraps like Vollkorn and does not shift. The painted face is still Vollkorn."
+      },
+      {
+        "rule": "design-system-font",
+        "value": "ubuntu caps fallback",
+        "createdAt": "2026-12-11T02:18:57.769Z",
+        "reason": "planner: metric-matched local(Arial) fallback for DESIGN.md's Ubuntu labels (prevents pill width shift on swap), added in owner commit f538558; not a new brand font"
+      }
+    ]
+  }
+}
