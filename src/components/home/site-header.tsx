@@ -170,7 +170,7 @@ export function SiteHeader({
       </nav>
 
       {/* Right notch: language, call to action, and the menu on smaller screens */}
-      <div className="absolute right-0 top-0 z-20 flex h-14 items-center justify-end gap-3.5 rrounded-bl-notch bg-white pl-6 pr-1 nav:w-85">
+      <div className="absolute right-0 top-0 z-20 flex h-14 items-center justify-end gap-3.5 rounded-bl-notch bg-white pl-6 pr-1 nav:w-85">
         <details className="relative max-[720px]:hidden">
           <summary
             aria-label={`${nav.currentLanguage}, ${nav.languageLabel}`}
