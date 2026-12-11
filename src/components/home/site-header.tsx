@@ -136,10 +136,13 @@ export function SiteHeader({
       <div className="absolute left-0 top-0 z-20 flex h-14 items-center rounded-br-[28px] bg-white pl-1 pr-6 nav:w-[340px]">
         <Link
           href={href(lang, "home")}
-          className="flex items-center gap-2.5 whitespace-nowrap font-display text-xl font-semibold text-green-900"
+          className="flex items-center gap-3 whitespace-nowrap font-display text-[26px] leading-none font-semibold tracking-tight text-green-900"
         >
-          <Logo alt="" />
-          <span className="max-[720px]:sr-only">{site.name}</span>
+          <Logo alt="" height={46} />
+          {/* House heading voice: one word in italic 400, brown like the cup (DESIGN.md typography) */}
+          <span className="max-[720px]:sr-only">
+            {site.name.split(" ")[0]} <span className="font-normal italic text-brown">{site.name.split(" ").slice(1).join(" ")}</span>
+          </span>
         </Link>
         <span className="ear ear-br left-full top-0" />
         <span className="ear ear-br left-0 top-full" />
