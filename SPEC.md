@@ -105,7 +105,7 @@ Use these naturally in titles, H1/H2, first paragraph, alt text and internal lin
 | Urrao | Urrao coffee region | Chiroso coffee, Antioquia specialty coffee, Páramo del Sol | región cafetera de Urrao | café Chiroso, café especial de Antioquia |
 | Journal: Chiroso | what is Chiroso coffee | Chiroso variety, Urrao, flavor profile | qué es el café Chiroso | variedad Chiroso, perfil de taza |
 
-Brand entity, always written the same: **Colombian Coffee Origins** (working name) · Urrao & Medellín, Antioquia, Colombia · placeholders for email, WhatsApp, Instagram and LinkedIn in `src/lib/site.ts`.
+Brand entity, always written the same: **Buena Taza** (buenataza.co) · Urrao & Medellín, Antioquia, Colombia · contacto@buenataza.co · WhatsApp +57 321 783 7227 · placeholders for Instagram and LinkedIn in `src/lib/site.ts`.
 
 ## 6. Structured data (JSON-LD)
 
