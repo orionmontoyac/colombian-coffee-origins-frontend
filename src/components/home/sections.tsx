@@ -354,7 +354,7 @@ export function SiteFooter({ lang, dict }: { lang: Locale; dict: Dictionary }) {
             href={href(lang, "home")}
             className="inline-flex items-center gap-3.5 font-display text-2xl font-semibold sm:text-[30px]"
           >
-            <Logo height={48} alt="" />
+            <Logo height={48} alt="" tone="light" />
             <Wordmark height={36} tone="light" />
           </Link>
           <p className="mt-[18px] text-lg leading-relaxed text-mist">{f.tagline}</p>
