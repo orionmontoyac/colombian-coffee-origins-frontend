@@ -168,6 +168,18 @@
   --breakpoint-wide: 85rem;   /* 1360px: cards tuck into the banner, three columns */
 }
 
+/* Fira and Ubuntu stay on their metric fallbacks until after first paint (layout.tsx adds
+   .fonts-on at 400ms), so their six files don't compete with the LCP image and main script.
+   Fallbacks are size-adjusted, so the swap shifts layout very little. */
+html[lang] {
+  --font-fira-sans: "firaSans Fallback", Arial, sans-serif;
+  --font-ubuntu: "ubuntu Fallback", Arial, sans-serif;
+}
+html[lang].fonts-on {
+  --font-fira-sans: firaSans, "firaSans Fallback", Arial, sans-serif;
+  --font-ubuntu: ubuntu, "ubuntu Fallback", Arial, sans-serif;
+}
+
 body {
   background: var(--white);
   color: var(--ink);
@@ -362,4 +374,5 @@ dialog[data-testid="cart-drawer"][open]::backdrop { animation: backdrop-in var(-
   line-gap-override: 2.67%;
   size-adjust: 93.7%;
 }
-.font-label.uppercase { font-family: ubuntu, "ubuntu Caps Fallback", Arial, sans-serif; }
+.font-label.uppercase { font-family: "ubuntu Caps Fallback", Arial, sans-serif; }
+html.fonts-on .font-label.uppercase { font-family: ubuntu, "ubuntu Caps Fallback", Arial, sans-serif; }

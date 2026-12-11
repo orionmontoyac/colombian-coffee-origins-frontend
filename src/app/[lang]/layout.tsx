@@ -17,8 +17,8 @@ const vollkorn = localFont({
 const firaSans = localFont({
   variable: "--font-fira-sans",
   preload: false,
-  // Not preloaded (home LCP) and optional so the late swap never shifts layout (CLS); see DECISIONS.md 2026-11-14
-  display: "optional",
+  // Not preloaded and only applied after first paint (.fonts-on, see globals.css) to keep them off the LCP path
+  display: "swap",
   src: [
     { path: "../../fonts/fira-sans/FiraSans-Regular.woff2", weight: "400", style: "normal" },
     { path: "../../fonts/fira-sans/FiraSans-Italic.woff2", weight: "400", style: "italic" },
@@ -29,7 +29,7 @@ const firaSans = localFont({
 const ubuntu = localFont({
   variable: "--font-ubuntu",
   preload: false,
-  display: "optional",
+  display: "swap",
   src: [
     { path: "../../fonts/ubuntu/Ubuntu-Medium.woff2", weight: "500", style: "normal" },
     { path: "../../fonts/ubuntu/Ubuntu-Bold.woff2", weight: "700", style: "normal" },
@@ -62,6 +62,11 @@ export default async function RootLayout({
       className={`${vollkorn.variable} ${firaSans.variable} ${ubuntu.variable} h-full antialiased`}
     >
       <body className="min-h-full">
+        <script
+          dangerouslySetInnerHTML={{
+            __html: "setTimeout(function(){document.documentElement.classList.add('fonts-on')},400)",
+          }}
+        />
         {children}
       </body>
     </html>

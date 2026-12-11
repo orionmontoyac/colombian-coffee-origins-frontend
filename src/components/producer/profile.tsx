@@ -146,6 +146,8 @@ function Story({
             src={farmersHarvest}
             alt={t.imageAlt}
             fill
+            loading="eager"
+            fetchPriority="high"
             sizes="(min-width: 1024px) 48vw, 100vw"
             className="object-cover object-[40%_center]"
           />

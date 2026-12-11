@@ -33,7 +33,7 @@ export function FilterBar({
     >
       <div className="flex flex-1 flex-wrap items-center gap-2">{children}</div>
       {count ? <p className="font-label text-label-md" aria-live="polite">{count}</p> : null}
-      {sort ? <div className="flex items-center gap-2">{sort}</div> : null}
+      {sort ? <div className="flex basis-full items-center gap-2 sm:basis-auto">{sort}</div> : null}
     </div>
   );
 }

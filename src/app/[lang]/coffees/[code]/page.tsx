@@ -70,6 +70,7 @@ export default async function LotPage({ params }: PageProps<"/[lang]/coffees/[co
           alt={lot.imageAlt[lang]}
           fill
           priority
+          fetchPriority="high"
           sizes="(min-width: 1024px) 52vw, 100vw"
           className="object-cover"
         />
