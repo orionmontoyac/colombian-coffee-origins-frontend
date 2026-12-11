@@ -7,7 +7,7 @@ for (const lang of ["en", "es"]) {
   test(`brand ${lang}: logo, contact, axe, screenshots`, async ({ page }, info) => {
     const width = w(page);
     await page.goto(`/${lang}/contact`);
-    const logos = page.locator('header img[src*="logo"], footer img[src*="logo"]');
+    const logos = page.locator('header img[src*="brand"], footer img[src*="brand"]');
     expect(await logos.count()).toBeGreaterThanOrEqual(2);
     for (const l of await logos.all()) {
       await l.scrollIntoViewIfNeeded();
@@ -26,7 +26,7 @@ for (const lang of ["en", "es"]) {
       await page.screenshot({ path: `${base}-full.png`, fullPage: true });
       await page.evaluate(() => window.scrollTo(0, 0));
       await page.screenshot({ path: `${base}-header.png`, clip: { x: 0, y: 0, width, height: 140 } });
-      const f = await page.locator("footer:has(img[src*=\"logo\"])").first().evaluate((e) => {
+      const f = await page.locator("footer:has(img[src*=\"brand\"])").first().evaluate((e) => {
         const r = e.getBoundingClientRect();
         return { x: 0, y: r.top + scrollY, width: innerWidth, height: Math.max(r.height, e.scrollHeight) };
       });

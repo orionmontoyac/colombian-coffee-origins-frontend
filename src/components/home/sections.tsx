@@ -6,6 +6,7 @@ import { sampleLots, type SampleLot } from "@/data/sample-lots";
 import { ColombiaIcon } from "@/components/ui/colombia-icons";
 import { CtaPanel } from "@/components/ui/cta-panel";
 import { Logo } from "@/components/ui/logo";
+import { Wordmark } from "@/components/ui/wordmark";
 import { LotCard } from "@/components/ui/lot-card";
 import { SectionHeader } from "@/components/ui/section-header";
 import { TrustBadge } from "@/components/ui/trust-badge";
@@ -354,7 +355,7 @@ export function SiteFooter({ lang, dict }: { lang: Locale; dict: Dictionary }) {
             className="inline-flex items-center gap-3.5 font-display text-2xl font-semibold sm:text-[30px]"
           >
             <Logo height={48} alt="" />
-            {site.name}
+            <Wordmark height={36} tone="light" />
           </Link>
           <p className="mt-[18px] text-lg leading-relaxed text-mist">{f.tagline}</p>
         </div>

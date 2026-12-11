@@ -5,8 +5,7 @@ import Link from "next/link";
 import { useEffect, useId, useRef, useState, type MouseEvent } from "react";
 import type { Dictionary, Locale } from "@/app/[lang]/dictionaries";
 import { CartIcon } from "@/components/ui/icons";
-import { Logo } from "@/components/ui/logo";
-import { site } from "@/lib/site";
+import { Wordmark } from "@/components/ui/wordmark";
 import { SkipLink } from "@/components/ui/skip-link";
 import { uiLabels } from "@/components/ui/labels";
 import { href } from "@/lib/routes";
@@ -133,16 +132,12 @@ export function SiteHeader({
     <header>
       <SkipLink label={skipLabel ?? labels.skipToContent} />
       {/* Left notch: logo */}
-      <div className="absolute left-0 top-0 z-20 flex h-14 items-center rounded-br-[28px] bg-white pl-1 pr-6 nav:w-[340px]">
+      <div className="absolute left-0 top-0 z-20 flex h-14 items-center rounded-br-notch bg-white pl-1 pr-6 nav:w-85">
         <Link
           href={href(lang, "home")}
-          className="flex items-center gap-3 whitespace-nowrap font-display text-[26px] leading-none font-semibold tracking-tight text-green-900"
+          className="flex items-center pl-3"
         >
-          <Logo alt="" height={46} />
-          {/* House heading voice: one word in italic 400, brown like the cup (DESIGN.md typography) */}
-          <span className="max-[720px]:sr-only">
-            {site.name.split(" ")[0]} <span className="font-normal italic text-brown">{site.name.split(" ").slice(1).join(" ")}</span>
-          </span>
+          <Wordmark height={30} />
         </Link>
         <span className="ear ear-br left-full top-0" />
         <span className="ear ear-br left-0 top-full" />
@@ -161,7 +156,7 @@ export function SiteHeader({
               href={href(lang, key)}
               aria-current={isActive ? "page" : undefined}
               title={key === "shop" ? nav.shopOnlyCo : undefined}
-              className={`inline-flex items-center gap-1.5 whitespace-nowrap rounded-full px-3.5 py-2.5 font-label text-xs uppercase tracking-[0.05em] ${
+              className={`inline-flex items-center gap-1.5 whitespace-nowrap rounded-full px-3.5 py-2.5 font-label text-xs uppercase tracking-wider ${
                 isActive
                   ? "bg-white font-bold text-green-900"
                   : "bg-white/12 font-medium text-white hover:bg-white/20"
@@ -175,11 +170,11 @@ export function SiteHeader({
       </nav>
 
       {/* Right notch: language, call to action, and the menu on smaller screens */}
-      <div className="absolute right-0 top-0 z-20 flex h-14 items-center justify-end gap-3.5 rounded-bl-[28px] bg-white pl-6 pr-1 nav:w-[340px]">
+      <div className="absolute right-0 top-0 z-20 flex h-14 items-center justify-end gap-3.5 rrounded-bl-notch bg-white pl-6 pr-1 nav:w-85">
         <details className="relative max-[720px]:hidden">
           <summary
             aria-label={`${nav.currentLanguage}, ${nav.languageLabel}`}
-            className="inline-flex min-h-[46px] cursor-pointer items-center gap-1.5 whitespace-nowrap rounded-full border-[1.5px] border-line px-3.5 py-2.5 text-sm font-label font-medium text-green-900"
+            className="inline-flex min-h-11.5 cursor-pointer items-center gap-1.5 whitespace-nowrap rounded-full border-[1.5px] border-line px-3.5 py-2.5 text-sm font-label font-medium text-green-900"
           >
             <GlobeIcon />
             {nav.currentLanguage}
@@ -216,7 +211,7 @@ export function SiteHeader({
         ) : (
           <Link
             href={href(lang, "samples")}
-            className="whitespace-nowrap rounded-full bg-lime-500 px-6 py-[15px] max-[720px]:hidden text-sm font-label font-medium text-green-900 hover:brightness-95"
+            className="whitespace-nowrap rounded-full bg-lime-500 px-6 py-3.75 max-[720px]:hidden text-sm font-label font-medium text-green-900 hover:brightness-95"
           >
             {nav.cta}
           </Link>
