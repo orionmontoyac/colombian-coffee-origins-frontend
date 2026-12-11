@@ -176,7 +176,7 @@ Each page task has these **standard checkpoints** in addition to its own:
   - [x] All e2e specs green; report `artifacts/reports/qa-final.md` all PASS.
   - Verify: `npm run test:e2e`
 - [ ] **T5.3 Fix round** · Owner: planner (assigns fixes to owners)
-  - [ ] Every P0/P1 from T5.1 fixed and re-verified.
+  - [x] Every P0/P1 from T5.1 fixed and re-verified.
   - [x] Home mobile Performance ≥ 90 (now 0.94–0.96 after AVIF; was 85 /en, 86 /es): LCP is about 4.1 s on the hero photo with about 810 ms render delay; the top opportunity is unused JS (about 300 ms). Not caused by motion (A/B tested). Owner: page-builder (home) + foundation (image/fonts/JS).
   - [x] Regressions seen in the T4.2 full run (681 passed / 58 failed / 49 skipped), diagnosed by qa in T5.1: lot-card link `aria-label="Variety, CODE"` label-content-name-mismatch (lots, lot and producer axe tests); home JSON-LD missing FAQPage after the T3.1 switch; content.spec expects 2 table rows on Urrao but T3.2's facts table adds more; the unknown-lot 404 still emits JSON-LD; axe on /es/tienda/vender (one project) and the producers index (mobile).
   - [x] shop.spec.ts: the non-CO tests assert the `X-Robots-Tag: noindex, follow` header (the proxy sets it now) instead of a noindex meta tag (page-builder, shop files).
