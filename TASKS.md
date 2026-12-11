@@ -185,8 +185,8 @@ Each page task has these **standard checkpoints** in addition to its own:
   - [x] Lots catalog cards link the producer: in `src/app/[lang]/coffees/page.tsx` `toItem`, pass `producerHref={lot.producerSlug ? producerHref(lang, lot.producerSlug) : undefined}` (page-builder, T2.1 files).
   - [x] Shop product card: fix the `label-content-name-mismatch` (Add button accessible name must start with its visible text), then remove the axe exclusion in shop.spec.ts (page-builder, shop files).
   - [x] Forms show their result after a submit without JavaScript (with cacheComponents/PPR the POST to a static page returns no HTML): redirect-based fallback (e.g. `?sent=1` / `?error=` with a dynamic segment) in src/lib/actions + src/components/forms, owned by page-builder (T2.6 files).
-  - [ ] Lighthouse mobile LCP ≤ 2.5 s (2026-12-10 verify: /es 3.6 s, /en 3.6–4.3 s, /en/coffees/urr-024 3.4 s, /en/producers/luz-mery-higuita 3.6 s; same numbers on 2026-11-17 20:07, so not from Phase 6). LCP is the hero/banner photo: check `priority`/`fetchPriority`, `sizes`, AVIF size, render-blocking CSS/fonts. Owner: page-builder (home, lot, producer) + foundation-builder (shared image/fonts).
-  - [ ] /en/coffees CLS < 0.05 (now 0.093, cause "Web font loaded": FiraSans Regular/SemiBold, Ubuntu Medium). Owner: foundation-builder (fonts, globals.css fallbacks).
+  - [ ] Lighthouse mobile LCP ≤ 2.5 s (2026-12-10 later: 3.0-3.1 s after font deferral, see DECISIONS; was 2026-12-10 verify: /es 3.6 s, /en 3.6–4.3 s, /en/coffees/urr-024 3.4 s, /en/producers/luz-mery-higuita 3.6 s; same numbers on 2026-11-17 20:07, so not from Phase 6). LCP is the hero/banner photo: check `priority`/`fetchPriority`, `sizes`, AVIF size, render-blocking CSS/fonts. Owner: page-builder (home, lot, producer) + foundation-builder (shared image/fonts).
+  - [x] /en/coffees CLS < 0.05 (now 0.093, cause "Web font loaded": FiraSans Regular/SemiBold, Ubuntu Medium). Owner: foundation-builder (fonts, globals.css fallbacks).
   - Verify: `bash scripts/factory/is-done.sh`
 
 ## Phase 6 — Brand: Buena Taza (owner request, 2026-12-10)
