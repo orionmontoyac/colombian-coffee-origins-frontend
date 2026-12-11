@@ -41,8 +41,9 @@ test.describe("shop in Colombia", () => {
     expect(json).toContain("MerchantReturnPolicy");
   });
 
-  test("filters narrow the grid", async ({ page }) => {
+  test("filters narrow the grid", async ({ page }, testInfo) => {
     await ready(page, "/en/shop");
+    if (testInfo.project.name === "mobile") await page.getByRole("button", { name: "Filters", exact: true }).click();
     await page.getByRole("button", { name: "Under COP 50,000" }).click();
     await expect(page.getByText("Showing 4 of 8 coffees")).toBeVisible();
     await page.getByRole("button", { name: "Dark roast" }).click();

@@ -202,6 +202,6 @@ Owner-provided facts (not placeholders anymore): name **Buena Taza** · domain *
   - [x] Organization JSON-LD: `logo` points to the new logo file, `url` = base URL, `contactPoint` has email and telephone `+573217837227`.
   - [x] SPEC.md brand line already updated by owner; llms.txt / llms-full.txt / facts use the new name and contact.
   - Verify: `npm run build && ! grep -rn "Colombian Coffee Origins\|yourdomain" src && npm run check:seo -- --ai && npx playwright test tests/e2e/facts.spec.ts`
-- [ ] **T6.3 Brand QA** · Owner: qa · after T6.2
-  - [ ] Screenshots of header, footer, contact page at 1440/390 EN/ES show the logo and new contact; axe clean; existing specs that assert the old name/placeholders are updated.
+- [x] **T6.3 Brand QA** · Owner: qa · after T6.2
+  - [x] Screenshots of header, footer, contact page at 1440/390 EN/ES show the logo and new contact; axe clean; existing specs that assert the old name/placeholders are updated.
   - Verify: `npm run test:e2e`

@@ -96,7 +96,7 @@ for (const path of ["/en/privacy", "/es/privacidad", "/en/terms", "/es/terminos"
   test(`${path} is marked as a draft and names the PQRS contact`, async ({ page }) => {
     await page.goto(path);
     await expect(page.locator("main")).toContainText(/draft for legal review|borrador para revisión legal/i);
-    await expect(page.locator("main a[href^='mailto:pqrs@']")).toHaveCount(1);
+    await expect(page.locator("main a[href^='mailto:contacto@buenataza.co']")).toHaveCount(1);
   });
 }
 
